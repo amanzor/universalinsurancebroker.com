@@ -93,10 +93,10 @@ const copy = {
   es: {
     heroTitle: "Seguro de Auto en Florida",
     heroSubtitle: "Cotice su seguro de carro en menos de 10 minutos",
-    introTitle: "Las Mejores Tarifas de Auto en la Florida",
+    introTitle: "Cotice su Seguro de Auto Barato en Florida",
     introBefore: "En ",
     introAfter:
-      ", trabajamos con más de 100 aseguradoras para encontrarle la mejor tarifa posible en su póliza de auto. Ya sea que maneje un sedán, una camioneta, una SUV, una motocicleta o un vehículo exótico, podemos asegurarlo. Nuestras sólidas relaciones con concesionarios en todo el estado le permiten estar cubierto desde el momento en que sale con su vehículo.",
+      ", trabajamos con más de 100 aseguradoras para encontrarle la mejor tarifa posible en su seguro de auto, o aseguranza de carro, como dicen muchos. Puede cotizar en línea en minutos o llamarnos y hacerlo todo en español. Ya sea que maneje un sedán, una camioneta, una SUV, una motocicleta o un vehículo exótico, podemos asegurarlo. Nuestras sólidas relaciones con concesionarios en todo el estado le permiten estar cubierto desde el momento en que sale con su vehículo.",
     introSecond:
       "Aseguramos cualquier vehículo: nuevo o usado, financiado o pagado, personal o comercial. Nuestro equipo compara cotizaciones lado a lado para que nunca pague de más. Además, gracias a nuestras alianzas con concesionarios, hacemos que el proceso de compra y aseguramiento sea sencillo.",
     featuresTitle: "Por Qué Elegirnos para su Seguro de Auto",
@@ -235,7 +235,7 @@ const guide = {
       { title: "Reembolso de Auto de Alquiler y Asistencia en la Carretera", body: "Coberturas opcionales que pueden ayudar a pagar un auto de alquiler mientras reparan el suyo, y servicios de grúa, arranque de batería o apertura de puertas." },
     ],
 
-    rateTitle: "Qué Afecta su Tarifa y Cómo Ahorrar",
+    rateTitle: "Seguro de Auto Barato: Qué Afecta su Tarifa y Cómo Ahorrar",
     rateIntro:
       "Cada aseguradora evalúa el riesgo de manera un poco diferente; por eso un mismo conductor puede recibir cotizaciones muy distintas. Estos son algunos de los factores que las aseguradoras suelen considerar:",
     rateFactors: [

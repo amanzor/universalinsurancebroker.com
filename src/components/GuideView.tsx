@@ -93,6 +93,47 @@ export default function GuideView({ slug }: { slug: string }) {
                 ))}
               </ul>
             )}
+            {s.table && (
+              <div className="mt-4 overflow-hidden rounded-xl border border-gray-200">
+                <table className="w-full text-left text-sm leading-relaxed max-sm:block">
+                  <thead className="bg-primary-50 text-primary-900 max-sm:sr-only">
+                    <tr>
+                      {s.table.head.map((h) => (
+                        <th key={h} scope="col" className="px-4 py-3 font-semibold">
+                          {h}
+                        </th>
+                      ))}
+                    </tr>
+                  </thead>
+                  <tbody className="divide-y divide-gray-200 max-sm:block">
+                    {s.table.rows.map((row) => (
+                      <tr key={row[0]} className="max-sm:block max-sm:py-2">
+                        {row.map((cell, i) =>
+                          i === 0 ? (
+                            <th key={i} scope="row" className="px-4 py-3 font-semibold text-primary-900 max-sm:block max-sm:pb-1">
+                              {cell}
+                            </th>
+                          ) : (
+                            <td key={i} className="px-4 py-3 max-sm:block max-sm:py-1">
+                              <span className="font-medium text-gray-500 sm:hidden">{s.table!.head[i].endsWith("?") ? s.table!.head[i] : `${s.table!.head[i]}:`} </span>
+                              {cell}
+                            </td>
+                          ),
+                        )}
+                      </tr>
+                    ))}
+                  </tbody>
+                </table>
+              </div>
+            )}
+            {s.link && (
+              <Link
+                href={lp(s.link.href)}
+                className="mt-3 inline-flex items-center gap-1 font-semibold text-primary-700 hover:underline"
+              >
+                {s.link.label} <ArrowRight className="h-4 w-4" aria-hidden />
+              </Link>
+            )}
           </section>
         ))}
 
