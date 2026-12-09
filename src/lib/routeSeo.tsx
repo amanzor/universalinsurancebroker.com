@@ -55,9 +55,9 @@ const ROUTES: Record<RouteKey, Record<Lang, RouteCopy>> = {
       service: "Auto Insurance",
     },
     es: {
-      title: "Seguros de Auto en Florida: Cotice su Seguro de Carro",
+      title: "Seguro de Auto Barato en Florida: Cotice en Línea",
       description:
-        "Cotice su seguro de auto (aseguranza de carro) en Florida en menos de 10 minutos. Comparamos más de 100 aseguradoras. Auto personal y comercial, en español.",
+        "Cotice su seguro de auto (aseguranza de carro) en línea o por teléfono en menos de 10 minutos. Comparamos más de 100 aseguradoras en Florida, en español.",
       service: "Seguro de Auto",
     },
   },

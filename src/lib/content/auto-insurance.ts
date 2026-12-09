@@ -20,6 +20,14 @@ export const faq: PageFaq = {
       a: "Yes. Our team speaks English and Spanish, and we can explain your quote, your coverage options and your policy documents in whichever language you prefer, by phone or in person at our Florida offices.",
     },
     {
+      q: "How can I find cheap car insurance in Florida?",
+      a: "Compare several carriers, because each one prices the same driver differently. Ask about bundling with home or renters insurance, insuring more than one car, safe-driver and paid-in-full discounts, and whether a higher deductible makes sense for you. The cheapest policy isn't always the best one: if you own a home or have savings, the state minimum may leave you exposed. As a broker, we compare 100+ carriers with one application.",
+    },
+    {
+      q: "Can I get a car insurance quote online?",
+      a: "Yes. You can start your quote online at any time through our quote portal, and a licensed agent will go over your options and help you start the policy, often the same day. You can also call us or visit one of our Florida offices.",
+    },
+    {
       q: "How fast can I get insured?",
       a: "In many cases we can prepare a quote in under 10 minutes. Once you choose a policy and the carrier approves it, coverage can often start the same day, and you can usually receive proof of insurance right away. Timing depends on the carrier and on the information and documents needed.",
     },
@@ -48,6 +56,18 @@ export const faq: PageFaq = {
     {
       q: "¿Puedo obtener una cotización de seguro de auto en español?",
       a: "Sí. Nuestro equipo habla inglés y español, y podemos explicarle su cotización, sus opciones de cobertura y los documentos de su póliza en el idioma que usted prefiera, por teléfono o en persona en nuestras oficinas de la Florida.",
+    },
+    {
+      q: "¿Cómo consigo un seguro de auto barato en Florida?",
+      a: "Compare varias aseguradoras, porque cada una le pone un precio distinto al mismo conductor. Pregunte por descuentos al combinar su seguro de auto con el de hogar o inquilino, por asegurar más de un auto, por manejo seguro y por pagar la prima completa, y considere si le conviene un deducible más alto. El seguro más barato no siempre es el mejor: si tiene casa o ahorros, el mínimo del estado puede dejarlo expuesto. Como corredor, comparamos más de 100 aseguradoras con una sola solicitud.",
+    },
+    {
+      q: "¿Puedo cotizar y comprar mi seguro de auto en línea?",
+      a: "Sí. Puede empezar su cotización en línea a cualquier hora en nuestro portal de cotizaciones, y un agente con licencia revisa sus opciones con usted y le ayuda a activar la póliza, muchas veces el mismo día. Si prefiere, también puede llamarnos o visitar una de nuestras oficinas en Florida.",
+    },
+    {
+      q: "¿Qué es la aseguranza de carro?",
+      a: "Es otra forma de decir seguro de auto; muchos hispanohablantes en Estados Unidos le dicen aseguranza. En Florida, la aseguranza de carro mínima para registrar un vehículo es $10,000 de Protección contra Lesiones Personales (PIP) y $10,000 de Responsabilidad Civil por Daños a la Propiedad (PDL).",
     },
     {
       q: "¿Qué tan rápido puedo asegurarme?",

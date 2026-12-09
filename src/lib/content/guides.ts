@@ -13,7 +13,8 @@ export const REVIEWED_ON: Bilingual<string> = { en: "November 2026", es: "noviem
 /** ISO date of the last review, for structured data. */
 export const REVIEWED_ISO = "2026-11-25";
 
-export type GuideSection = { h: string; p: string[]; list?: string[] };
+export type GuideTable = { head: string[]; rows: string[][] };
+export type GuideSection = { h: string; p: string[]; list?: string[]; table?: GuideTable; link?: { href: string; label: string } };
 export type GuideFaq = { q: string; a: string };
 export type GuideCopy = {
   title: string;
@@ -43,20 +44,34 @@ export const GUIDES: Guide[] = [
       en: {
         title: "Florida Car Insurance Requirements (2026): Minimum Coverage Explained",
         description:
-          "Does Florida require car insurance? Yes: $10,000 PIP and $10,000 property damage. What the minimum covers, what lenders require, and SR-22/FR-44 rules.",
+          "Florida's minimum car insurance is $10,000 PIP and $10,000 property damage. What it covers, what leases and lenders require, and SR-22/FR-44 rules.",
         intro:
-          "Florida is a no-fault state, and its car insurance rules work differently from most of the country. Here's what you're required to carry, what that coverage actually pays for, and where the gaps are.",
+          "Florida requires every registered car to carry at least $10,000 of Personal Injury Protection (PIP) and $10,000 of Property Damage Liability (PDL). Because Florida is a no-fault state, its rules work differently from most of the country. Here's what you're required to carry, what that coverage actually pays for, and where the gaps are.",
         takeaways: [
           "Every Florida-registered vehicle with four or more wheels needs at least $10,000 of Personal Injury Protection (PIP) and $10,000 of Property Damage Liability (PDL).",
           "Bodily Injury Liability isn't required to register most cars, but without it your own savings are exposed if you injure someone.",
-          "Letting your insurance lapse can get your license and registration suspended.",
+          "Letting your insurance lapse can get your license and registration suspended for up to three years, even if the car is parked.",
           "After certain violations the state requires an SR-22, and after a DUI an FR-44 with much higher limits.",
         ],
         sections: [
           {
+            h: "Florida minimum car insurance at a glance",
+            p: ["What the state requires on a private passenger car, and what's up to you or your lender:"],
+            table: {
+              head: ["Coverage", "Required in Florida?", "Minimum"],
+              rows: [
+                ["Personal Injury Protection (PIP)", "Yes, to register the car", "$10,000"],
+                ["Property Damage Liability (PDL)", "Yes, to register the car", "$10,000"],
+                ["Bodily Injury Liability (BIL)", "Only if the state orders an SR-22 or FR-44 (or for a taxi)", "SR-22: $10,000 / $20,000; FR-44: $100,000 / $300,000"],
+                ["Uninsured Motorist (UM)", "Comes with a policy that has Bodily Injury Liability unless you reject it in writing", "Not set by the state"],
+                ["Collision and Comprehensive", "Not by the state; lenders and leasing companies usually require them", "Set by your lender"],
+              ],
+            },
+          },
+          {
             h: "The minimum coverage Florida requires",
             p: [
-              "To register a car in Florida you must carry two coverages, and you have to keep them for as long as the vehicle is registered, even if you aren't driving it:",
+              "To register a car in Florida you must carry two coverages from an insurer licensed in Florida, and you have to keep them for as long as the vehicle is registered, even if you aren't driving it or it doesn't run:",
             ],
             list: [
               "$10,000 of Personal Injury Protection (PIP), which pays for your own injuries no matter who caused the accident.",
@@ -86,8 +101,28 @@ export const GUIDES: Guide[] = [
           {
             h: "What happens if your insurance lapses",
             p: [
-              "Insurers report cancellations to the state. If your registered vehicle goes without the required coverage, the Florida Department of Highway Safety and Motor Vehicles can suspend your driver's license and registration, and getting them back means paying a reinstatement fee that increases with repeat suspensions. If you sell a car or stop driving it, turn in the license plate before you cancel the insurance.",
+              "Insurers report cancellations to the state. If your registered vehicle goes without the required coverage, the Florida Department of Highway Safety and Motor Vehicles can suspend your driver's license and registration for up to three years, and getting them back means paying a reinstatement fee of up to $500 that increases with repeat suspensions. If you sell a car or stop driving it, turn in the license plate before you cancel the insurance.",
             ],
+          },
+          {
+            h: "New to Florida, or moving away",
+            p: [
+              "If you move to Florida, or you're a non-resident who starts working in Florida or enrolls children in a Florida public school, your car needs a Florida registration, a Florida license plate and a Florida insurance policy. The state gives you 10 days after you start the job or enroll your children to get the registration and plate. Your agent can move your current coverage to a Florida policy.",
+              "If you're leaving Florida, don't cancel your Florida insurance until the car is registered in your new state, or until you've turned in your Florida plate at a driver license office or tax collector's office.",
+            ],
+          },
+          {
+            h: "Proof of insurance in the car",
+            p: [
+              "Florida law requires you to have proof of your PIP and property damage coverage with you whenever you drive. A paper ID card, your policy or binder, or an electronic ID card on your phone all count. Showing an officer your insurance on your phone doesn't give them permission to look at anything else on it.",
+            ],
+          },
+          {
+            h: "Insurance requirements for a leased or financed car",
+            p: [
+              "The state minimum is the same for a car you lease or finance, but your contract almost always asks for more: Collision and Comprehensive, a maximum deductible, the lender or leasing company listed on your policy, and often Bodily Injury Liability limits above anything the state requires. If coverage lapses, the lender can buy insurance for the car and charge you for it.",
+            ],
+            link: { href: "/guides/florida-financed-car-insurance", label: "Insurance requirements for a financed car in Florida" },
           },
           {
             h: "SR-22 and FR-44 certificates",
@@ -119,6 +154,22 @@ export const GUIDES: Guide[] = [
             a: "Yes. Every vehicle registered in Florida with four or more wheels must carry at least $10,000 of Personal Injury Protection (PIP) and $10,000 of Property Damage Liability (PDL), and keep it for as long as the vehicle is registered.",
           },
           {
+            q: "What is the minimum car insurance in Florida?",
+            a: "$10,000 of Personal Injury Protection (PIP) and $10,000 of Property Damage Liability (PDL). That's often called 10/10 coverage. It's the least you need to register a car, but it doesn't cover injuries you cause to other people or damage to your own car.",
+          },
+          {
+            q: "Do I need insurance on a car I'm not driving?",
+            a: "Yes, as long as it's registered in Florida, even if it's parked or doesn't run. If you want to stop paying for insurance, turn in the license plate first; canceling the insurance while the car is still registered can lead to a license and registration suspension.",
+          },
+          {
+            q: "How long do I have to get Florida car insurance after moving here?",
+            a: "If you take a job in Florida or enroll your children in a Florida public school, you need a Florida registration, plate and insurance policy within 10 days. Ask your agent to move your coverage to a Florida policy before you register.",
+          },
+          {
+            q: "Can I show proof of insurance on my phone in Florida?",
+            a: "Yes. Florida accepts an electronic insurance ID card as proof of coverage, as well as a paper card, your policy or a binder.",
+          },
+          {
             q: "What insurance do I need on a leased or financed car in Florida?",
             a: "The state minimum is the same, but your lender or leasing company will almost always require Collision and Comprehensive as well, often with a maximum deductible, and many leases also require Bodily Injury Liability limits above the minimum. Your contract lists the exact requirements.",
           },
@@ -128,20 +179,34 @@ export const GUIDES: Guide[] = [
       es: {
         title: "Requisitos del Seguro de Auto en Florida (2026): Cobertura Mínima Explicada",
         description:
-          "¿Es obligatorio el seguro de auto en Florida? Sí: $10,000 de PIP y $10,000 de daños a la propiedad. Qué cubre el mínimo, qué exige el banco y SR-22/FR-44.",
+          "El seguro de auto mínimo en Florida es $10,000 de PIP y $10,000 de daños a la propiedad. Qué cubre, qué exigen el banco y el leasing, y SR-22/FR-44.",
         intro:
-          "Florida es un estado sin culpa (no-fault), y sus reglas de seguro de auto funcionan de forma diferente a las de la mayor parte del país. Aquí le explicamos qué está obligado a tener, qué paga realmente esa cobertura y dónde quedan los vacíos.",
+          "Florida exige que todo auto registrado tenga al menos $10,000 de Protección contra Lesiones Personales (PIP) y $10,000 de Responsabilidad por Daños a la Propiedad (PDL). Como Florida es un estado sin culpa (no-fault), sus reglas de seguro de auto funcionan de forma diferente a las de la mayor parte del país. Aquí le explicamos qué está obligado a tener, qué paga realmente esa cobertura y dónde quedan los vacíos.",
         takeaways: [
           "Todo vehículo de cuatro ruedas o más registrado en Florida necesita al menos $10,000 de Protección contra Lesiones Personales (PIP) y $10,000 de Responsabilidad por Daños a la Propiedad (PDL).",
           "La Responsabilidad por Lesiones Corporales no es obligatoria para registrar la mayoría de los autos, pero sin ella sus ahorros quedan expuestos si lesiona a alguien.",
-          "Dejar que su seguro se venza puede llevar a la suspensión de su licencia y su registro.",
+          "Dejar que su seguro se venza puede llevar a la suspensión de su licencia y su registro hasta por tres años, aunque el auto esté estacionado.",
           "Después de ciertas infracciones el estado exige un SR-22, y después de un DUI un FR-44 con límites mucho más altos.",
         ],
         sections: [
           {
+            h: "El seguro de auto mínimo en Florida, de un vistazo",
+            p: ["Lo que exige el estado para un auto de pasajeros, y lo que depende de usted o de su banco:"],
+            table: {
+              head: ["Cobertura", "¿Obligatoria en Florida?", "Mínimo"],
+              rows: [
+                ["Protección contra Lesiones Personales (PIP)", "Sí, para registrar el auto", "$10,000"],
+                ["Responsabilidad por Daños a la Propiedad (PDL)", "Sí, para registrar el auto", "$10,000"],
+                ["Responsabilidad por Lesiones Corporales (BIL)", "Solo si el estado le exige un SR-22 o FR-44 (o para un taxi)", "SR-22: $10,000 / $20,000; FR-44: $100,000 / $300,000"],
+                ["Conductor sin Seguro (UM)", "Viene incluida en una póliza con Responsabilidad por Lesiones Corporales, a menos que la rechace por escrito", "El estado no fija un mínimo"],
+                ["Colisión y Cobertura Integral", "No las exige el estado; los bancos y las compañías de leasing normalmente sí", "Las fija su banco"],
+              ],
+            },
+          },
+          {
             h: "La cobertura mínima que exige Florida",
             p: [
-              "Para registrar un auto en Florida debe tener dos coberturas, y debe mantenerlas mientras el vehículo esté registrado, aunque no lo esté manejando:",
+              "Para registrar un auto en Florida debe tener dos coberturas de una aseguradora con licencia en Florida, y debe mantenerlas mientras el vehículo esté registrado, aunque no lo esté manejando o no funcione:",
             ],
             list: [
               "$10,000 de Protección contra Lesiones Personales (PIP), que paga sus propias lesiones sin importar quién causó el accidente.",
@@ -171,8 +236,28 @@ export const GUIDES: Guide[] = [
           {
             h: "Qué pasa si su seguro se vence",
             p: [
-              "Las aseguradoras reportan las cancelaciones al estado. Si su vehículo registrado se queda sin la cobertura obligatoria, el Departamento de Seguridad en las Carreteras y Vehículos Motorizados de Florida puede suspender su licencia de conducir y su registro, y recuperarlos implica pagar una tarifa de reinstalación que aumenta con cada suspensión. Si vende un auto o deja de manejarlo, entregue la placa antes de cancelar el seguro.",
+              "Las aseguradoras reportan las cancelaciones al estado. Si su vehículo registrado se queda sin la cobertura obligatoria, el Departamento de Seguridad en las Carreteras y Vehículos Motorizados de Florida puede suspender su licencia de conducir y su registro hasta por tres años, y recuperarlos implica pagar una tarifa de reinstalación de hasta $500 que aumenta con cada suspensión. Si vende un auto o deja de manejarlo, entregue la placa antes de cancelar el seguro.",
             ],
+          },
+          {
+            h: "Si es nuevo en Florida o se muda a otro estado",
+            p: [
+              "Si se muda a Florida, o si no es residente pero empieza a trabajar en Florida o inscribe a sus hijos en una escuela pública de Florida, su auto necesita registro de Florida, placa de Florida y una póliza de seguro de Florida. El estado le da 10 días desde que empieza el trabajo o inscribe a sus hijos para obtener el registro y la placa. Su agente puede pasar su cobertura actual a una póliza de Florida.",
+              "Si se va de Florida, no cancele su seguro de Florida hasta que el auto esté registrado en su nuevo estado, o hasta que haya entregado la placa de Florida en una oficina de licencias de conducir o del recaudador de impuestos (tax collector).",
+            ],
+          },
+          {
+            h: "Prueba de seguro en el auto",
+            p: [
+              "La ley de Florida exige que lleve consigo una prueba de su cobertura de PIP y daños a la propiedad siempre que maneje. Sirven la tarjeta de seguro en papel, su póliza o binder, o una tarjeta de seguro electrónica en su teléfono. Mostrarle a un oficial su seguro en el teléfono no le da permiso para revisar nada más en él.",
+            ],
+          },
+          {
+            h: "Requisitos de seguro para un auto arrendado (lease) o financiado",
+            p: [
+              "El mínimo del estado es el mismo para un auto arrendado o financiado, pero su contrato casi siempre pide más: Choque (Collision) y Amplia (Comprehensive), un deducible máximo, el banco o la compañía de leasing incluidos en su póliza, y muchas veces límites de Responsabilidad por Lesiones Corporales más altos que cualquier mínimo del estado. Si la cobertura se vence, el banco puede comprar un seguro para el auto y cobrárselo a usted.",
+            ],
+            link: { href: "/guides/florida-financed-car-insurance", label: "Requisitos de seguro para un auto financiado en Florida" },
           },
           {
             h: "Certificados SR-22 y FR-44",
@@ -202,6 +287,22 @@ export const GUIDES: Guide[] = [
           {
             q: "¿Es obligatorio el seguro de auto en Florida?",
             a: "Sí. Todo vehículo de cuatro ruedas o más registrado en Florida debe tener al menos $10,000 de Protección contra Lesiones Personales (PIP) y $10,000 de Responsabilidad por Daños a la Propiedad (PDL), y mantenerlos mientras el vehículo esté registrado.",
+          },
+          {
+            q: "¿Cuál es el seguro de auto mínimo en Florida?",
+            a: "$10,000 de Protección contra Lesiones Personales (PIP) y $10,000 de Responsabilidad por Daños a la Propiedad (PDL), lo que a menudo se llama cobertura 10/10. Es lo mínimo para registrar un auto, pero no cubre las lesiones que usted le cause a otras personas ni los daños a su propio auto.",
+          },
+          {
+            q: "¿Necesito seguro en un auto que no estoy manejando?",
+            a: "Sí, mientras esté registrado en Florida, aunque esté estacionado o no funcione. Si quiere dejar de pagar el seguro, entregue primero la placa; cancelar el seguro con el auto todavía registrado puede llevar a la suspensión de su licencia y su registro.",
+          },
+          {
+            q: "¿Cuánto tiempo tengo para sacar seguro de Florida después de mudarme?",
+            a: "Si consigue trabajo en Florida o inscribe a sus hijos en una escuela pública de Florida, necesita registro, placa y póliza de seguro de Florida dentro de 10 días. Pídale a su agente que pase su cobertura a una póliza de Florida antes de registrar el auto.",
+          },
+          {
+            q: "¿Puedo mostrar la prueba de seguro en mi teléfono en Florida?",
+            a: "Sí. Florida acepta una tarjeta de seguro electrónica como prueba de cobertura, además de la tarjeta en papel, su póliza o un binder.",
           },
           {
             q: "¿Qué seguro necesito para un auto financiado o arrendado (lease) en Florida?",
