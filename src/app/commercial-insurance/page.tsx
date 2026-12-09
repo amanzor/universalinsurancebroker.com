@@ -30,7 +30,7 @@ import {
   ChevronDown,
 } from "lucide-react";
 import { cn, asset } from "@/lib/utils";
-import { COMPANY } from "@/lib/constants";
+import { COMPANY, DEALER_VENTURES_URL } from "@/lib/constants";
 import { useLang, useT, useLocalizePath } from "@/lib/useLang";
 import { faq } from "@/lib/content/commercial-insurance";
 
@@ -290,8 +290,22 @@ const industries = [
       en: "Garage liability, garagekeepers coverage for customer vehicles in your care, dealer bonds and coverage for your lot and inventory.",
       es: "Responsabilidad de garaje, cobertura garagekeepers para los vehículos de clientes bajo su cuidado, fianzas para concesionarios y cobertura para su lote e inventario.",
     },
+    // Links to our dealer program site (universaldealerservices.com).
+    links: [
+      {
+        label: { en: "Florida garage liability guide for dealers", es: "Guía de seguro de garaje para concesionarios" },
+        path: { en: "/guides/garage-liability-insurance-florida-dealers/", es: "/es/guias/seguro-responsabilidad-garaje-concesionarios/" },
+      },
+      {
+        label: { en: "A licensed agent at your dealership: Universal Dealer Services", es: "Un agente licenciado en su concesionario: Universal Dealer Services" },
+        path: { en: "/", es: "/es/" },
+      },
+    ],
   },
 ];
+
+const dealerLink = (path: string) =>
+  `${DEALER_VENTURES_URL}${path}?utm_source=universalinsurancebroker&utm_medium=referral&utm_campaign=commercial_dealers`;
 
 const quoteSteps = [
   {
@@ -773,6 +787,23 @@ export default function CommercialInsurancePage() {
                 <p className="text-gray-600 leading-relaxed">
                   {industry.description[lang]}
                 </p>
+                {industry.links && (
+                  <ul className="mt-4 space-y-2">
+                    {industry.links.map((l) => (
+                      <li key={l.path.en}>
+                        <a
+                          href={dealerLink(l.path[lang])}
+                          target="_blank"
+                          rel="noopener"
+                          className="inline-flex items-start gap-1.5 font-semibold text-primary-700 hover:text-primary-900 underline underline-offset-4"
+                        >
+                          <ArrowRight className="mt-1 h-4 w-4 shrink-0" aria-hidden />
+                          <span>{l.label[lang]}</span>
+                        </a>
+                      </li>
+                    ))}
+                  </ul>
+                )}
               </motion.div>
             ))}
           </div>
