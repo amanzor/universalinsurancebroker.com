@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { COMPANY } from "@/lib/constants";
+import { COMPANY, DEALER_VENTURES_URL } from "@/lib/constants";
 import { localizePath, type Lang } from "@/lib/i18n";
 
 /** Canonical production origin. Every canonical URL and sitemap entry uses it,
@@ -136,6 +136,13 @@ export function organizationJsonLd() {
         },
         openingHoursSpecification: openingHours,
         sameAs,
+        // Our dealer program, which runs its own site.
+        subOrganization: {
+          "@type": "InsuranceAgency",
+          "@id": `${DEALER_VENTURES_URL}/#organization`,
+          name: "Universal Dealer Services",
+          url: `${DEALER_VENTURES_URL}/`,
+        },
         department: COMPANY.locations.map((loc, i) => ({
           "@type": "InsuranceAgency",
           "@id": `${SITE_URL}/#office-${i + 1}`,

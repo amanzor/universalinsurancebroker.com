@@ -21,7 +21,9 @@ const Twitter = ({ className }: { className?: string }) => (
   <svg className={className} viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
 );
 import { asset } from "@/lib/utils";
-import { COMPANY, QUOTE_URL } from "@/lib/constants";
+import { COMPANY, DEALER_VENTURES_URL, QUOTE_URL } from "@/lib/constants";
+
+const DEALER_UTM = "utm_source=universalinsurancebroker&utm_medium=referral&utm_campaign=footer";
 import { useLang, useLocalizePath } from "@/lib/useLang";
 
 const insuranceLinks = [
@@ -39,6 +41,13 @@ const companyLinks = [
   { label: { en: "Insurance Guides", es: "Guías de Seguros" }, href: "/guides" },
   { label: { en: "Contact", es: "Contacto" }, href: "/contact" },
   { label: { en: "Get a Quote", es: "Cotizar Ahora" }, href: QUOTE_URL },
+  // Our dealer program has its own site; link it from every page so search
+  // engines tie the two brands together.
+  {
+    label: { en: "Universal Dealer Services", es: "Universal Dealer Services" },
+    href: `${DEALER_VENTURES_URL}/?${DEALER_UTM}`,
+    hrefEs: `${DEALER_VENTURES_URL}/es/?${DEALER_UTM}`,
+  },
 ];
 
 const copy = {
@@ -198,7 +207,7 @@ export default function Footer() {
                 <li key={link.href}>
                   {link.href.startsWith("http") ? (
                     <a
-                      href={link.href}
+                      href={lang === "es" && "hrefEs" in link && link.hrefEs ? link.hrefEs : link.href}
                       target="_blank"
                       rel="noopener noreferrer"
                       className="text-sm text-gray-400 hover:text-white transition-colors"
