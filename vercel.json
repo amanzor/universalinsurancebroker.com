@@ -352,6 +352,51 @@
       "source": "/es/home-insurance-quote",
       "destination": "/es/home-insurance/form",
       "permanent": true
+    },
+    {
+      "source": "/quote",
+      "destination": "/contact",
+      "permanent": true
+    },
+    {
+      "source": "/quote/",
+      "destination": "/contact",
+      "permanent": true
+    },
+    {
+      "source": "/quote.html",
+      "destination": "/contact",
+      "permanent": true
+    },
+    {
+      "source": "/coverage",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/coverage/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/coverage.html",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/dealer-ventures",
+      "destination": "https://universaldealerservices.com/",
+      "permanent": true
+    },
+    {
+      "source": "/dealer-ventures/",
+      "destination": "https://universaldealerservices.com/",
+      "permanent": true
+    },
+    {
+      "source": "/dealer-ventures.html",
+      "destination": "https://universaldealerservices.com/",
+      "permanent": true
     }
   ],
   "rewrites": [
