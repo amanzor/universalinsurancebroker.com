@@ -33,16 +33,23 @@ export type Guide = {
   /** Related service page (English path). */
   related: string;
   copy: Bilingual<GuideCopy>;
+  /** Set when this guide was re-reviewed after REVIEWED_ON; overrides it for this guide only. */
+  reviewed?: { on: Bilingual<string>; iso: string };
 };
+
+/** When a guide was last reviewed: its own date if set, else the shared one. */
+export const guideReviewed = (g: Guide) => g.reviewed ?? { on: REVIEWED_ON, iso: REVIEWED_ISO };
 
 export const GUIDES: Guide[] = [
   /* ──────────────────────────────────────────────────────────────── */
   {
     slug: "florida-car-insurance-requirements",
     related: "/auto-insurance",
+    // Re-checked for 2027: PIP repeal bills SB 522 / HB 769 (2026) died in committee; FLHSMV minimums unchanged.
+    reviewed: { on: { en: "January 2027", es: "enero de 2027" }, iso: "2027-01-01" },
     copy: {
       en: {
-        title: "Florida Car Insurance Requirements (2026): Minimum Coverage Explained",
+        title: "Florida Car Insurance Requirements (2027): Minimum Coverage Explained",
         description:
           "Florida's minimum car insurance is $10,000 PIP and $10,000 property damage. What it covers, what leases and lenders require, and SR-22/FR-44 rules.",
         intro:
@@ -177,7 +184,7 @@ export const GUIDES: Guide[] = [
         relatedLabel: "Get a Florida auto insurance quote",
       },
       es: {
-        title: "Requisitos del Seguro de Auto en Florida (2026): Cobertura Mínima Explicada",
+        title: "Requisitos del Seguro de Auto en Florida (2027): Cobertura Mínima Explicada",
         description:
           "El seguro de auto mínimo en Florida es $10,000 de PIP y $10,000 de daños a la propiedad. Qué cubre, qué exigen el banco y el leasing, y SR-22/FR-44.",
         intro:

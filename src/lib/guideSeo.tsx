@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import JsonLd from "@/components/JsonLd";
 import { localizePath, type Lang } from "@/lib/i18n";
-import { GUIDES, REVIEWED_ISO, guideBySlug } from "@/lib/content/guides";
+import { GUIDES, guideBySlug, guideReviewed } from "@/lib/content/guides";
 import { SITE_URL, breadcrumbJsonLd, pageMetadata } from "@/lib/seo";
 
 const INDEX = {
@@ -45,7 +45,7 @@ export function GuideJsonLd({ slug, lang }: { slug: string; lang: Lang }) {
     inLanguage,
     url,
     mainEntityOfPage: url,
-    dateModified: REVIEWED_ISO,
+    dateModified: guideReviewed(g).iso,
     image: `${SITE_URL}/images/og-image.jpg`,
     author: { "@id": `${SITE_URL}/#organization` },
     publisher: { "@id": `${SITE_URL}/#organization` },
