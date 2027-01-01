@@ -3,7 +3,7 @@
 import Link from "next/link";
 import { ArrowRight, BookOpen, CheckCircle2, Phone } from "lucide-react";
 import { COMPANY, QUOTE_URL } from "@/lib/constants";
-import { GUIDES, REVIEWED_ON, guideBySlug } from "@/lib/content/guides";
+import { GUIDES, guideBySlug, guideReviewed } from "@/lib/content/guides";
 import { useLang, useLocalizePath, useT } from "@/lib/useLang";
 
 const copy = {
@@ -60,7 +60,7 @@ export default function GuideView({ slug }: { slug: string }) {
           <h1 className="mt-4 text-3xl font-bold leading-tight tracking-tight sm:text-5xl">{c.title}</h1>
           <p className="mt-5 text-lg leading-relaxed text-primary-100">{c.intro}</p>
           <p className="mt-6 text-sm text-primary-200">
-            {t.reviewed}: {REVIEWED_ON[lang]}
+            {t.reviewed}: {guideReviewed(guide).on[lang]}
           </p>
         </div>
       </section>
