@@ -817,7 +817,7 @@ export const GUIDES: Guide[] = [
       en: {
         title: "Florida ACA Open Enrollment 2027: Deadlines and Free Help",
         description:
-          "Florida ACA Open Enrollment for 2027 runs Nov 1, 2026 to Jan 15, 2027. Enroll by Dec 15 for Jan 1 coverage. Special enrollment and free help in English and Spanish.",
+          "Florida ACA Open Enrollment for 2027 ends Jan 15, 2027: enroll by then for coverage starting Feb 1. Special enrollment and free help in English and Spanish.",
         intro:
           "Florida uses HealthCare.gov, the federal Health Insurance Marketplace, for Affordable Care Act (ACA) plans. Here's when you can enroll, what you'll need, and how to get help choosing a plan at no extra cost.",
         takeaways: [
@@ -898,7 +898,7 @@ export const GUIDES: Guide[] = [
       es: {
         title: "Inscripción Abierta del ACA en Florida 2027: Fechas Límite y Ayuda Gratis",
         description:
-          "La Inscripción Abierta del ACA en Florida para 2027 va del 1 de nov. de 2026 al 15 de ene. de 2027. Inscríbase antes del 15 de dic. para cobertura desde el 1 de enero. Ayuda gratis.",
+          "La Inscripción Abierta del ACA en Florida para 2027 termina el 15 de ene. de 2027: inscríbase antes y su cobertura empieza el 1 de feb. Ayuda gratis.",
         intro:
           "Florida usa HealthCare.gov, el Mercado de Seguros Médicos federal, para los planes de la Ley de Cuidado de Salud Asequible (ACA). Aquí le explicamos cuándo puede inscribirse, qué necesita y cómo obtener ayuda para elegir un plan sin costo adicional.",
         takeaways: [
