@@ -93,13 +93,13 @@ const ROUTES: Record<RouteKey, Record<Lang, RouteCopy>> = {
     en: {
       title: "Florida Health Insurance: Free Help with ACA Plans",
       description:
-        "Free help choosing an ACA (Obamacare) plan in Florida. Open Enrollment ends Jan 15; enroll now for coverage starting Feb 1. Bilingual agents.",
+        "Free help with ACA (Obamacare) health plans in Florida. Lost coverage, moved, married or had a baby? You may be able to enroll now. Bilingual agents.",
       service: "Health Insurance",
     },
     es: {
       title: "Seguros de Salud en Florida: Planes ACA (Obamacare) con Ayuda Gratis",
       description:
-        "Seguros médicos en Florida con ayuda gratis: planes ACA (Obamacare). La Inscripción Abierta termina el 15 de enero; cobertura desde el 1 de febrero.",
+        "Seguros médicos en Florida con ayuda gratis: planes ACA (Obamacare). ¿Perdió su cobertura, se mudó, se casó o tuvo un bebé? Puede que califique ahora.",
       service: "Seguro de Salud",
     },
   },

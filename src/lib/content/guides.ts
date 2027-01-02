@@ -813,17 +813,20 @@ export const GUIDES: Guide[] = [
   {
     slug: "florida-aca-open-enrollment",
     related: "/health-insurance",
+    // Updated after 2027 Open Enrollment closed (Jan 15, 2027). When HealthCare.gov
+    // publishes the next window, update the dates here and in src/lib/enrollment.ts.
+    reviewed: { on: { en: "January 2027", es: "enero de 2027" }, iso: "2027-01-16" },
     copy: {
       en: {
-        title: "Florida ACA Open Enrollment 2027: Deadlines and Free Help",
+        title: "Florida ACA Open Enrollment: Dates, Special Enrollment and Free Help",
         description:
-          "Florida ACA Open Enrollment for 2027 ends Jan 15, 2027: enroll by then for coverage starting Feb 1. Special enrollment and free help in English and Spanish.",
+          "Florida's 2027 ACA Open Enrollment ended Jan 15. You may still enroll after a qualifying life event. Special enrollment and free help in English and Spanish.",
         intro:
-          "Florida uses HealthCare.gov, the federal Health Insurance Marketplace, for Affordable Care Act (ACA) plans. Here's when you can enroll, what you'll need, and how to get help choosing a plan at no extra cost.",
+          "Florida uses HealthCare.gov, the federal Health Insurance Marketplace, for Affordable Care Act (ACA) plans. Open Enrollment for 2027 coverage ended on January 15, 2027. If you've had a qualifying life event, such as losing other coverage, you may still be able to enroll now. Here's when you can enroll, what you'll need, and how to get help choosing a plan at no extra cost.",
         takeaways: [
-          "Open Enrollment starts November 1.",
-          "For 2027 coverage, Open Enrollment runs November 1, 2026 through January 15, 2027. Enroll by December 15 for coverage that starts January 1; enroll December 16 to January 15 and it starts February 1.",
-          "Outside Open Enrollment you need a qualifying life event to enroll.",
+          "Open Enrollment for 2027 coverage ended January 15, 2027. The next Open Enrollment usually starts November 1.",
+          "Until then, you can enroll only after a qualifying life event, such as losing other coverage, moving, marriage or a new baby, usually within 60 days of it.",
+          "If you qualify, we can check your options and help you apply, in English or Spanish.",
           "Enrolling through a licensed agent doesn't cost you more: the premium is the same.",
         ],
         sections: [
@@ -836,7 +839,7 @@ export const GUIDES: Guide[] = [
           {
             h: "When you can enroll",
             p: [
-              "Open Enrollment for the coming year starts on November 1. For 2027 coverage it runs through January 15, 2027, as published on HealthCare.gov. To have coverage that starts on January 1, enroll by December 15; if you enroll between December 16 and January 15, coverage starts February 1. The dates have changed in recent years, so check HealthCare.gov each fall.",
+              "Open Enrollment for the coming year starts on November 1. For 2027 coverage it ran through January 15, 2027, as published on HealthCare.gov. To have coverage that starts on January 1, enroll by December 15; if you enroll between December 16 and January 15, coverage starts February 1. The dates have changed in recent years, so check HealthCare.gov each fall.",
               "During Open Enrollment you can also switch plans or update your information. If you already have a Marketplace plan, review it every year: premiums, networks and your financial help can all change.",
             ],
           },
@@ -846,7 +849,7 @@ export const GUIDES: Guide[] = [
               "Outside Open Enrollment, you can enroll only after a qualifying life event, usually within 60 days of it. Common examples:",
             ],
             list: [
-              "Losing other health coverage, such as a job-based plan or Medicaid.",
+              "Losing other health coverage, such as a job-based plan or Medicaid, or turning 26 and coming off a parent's plan.",
               "Moving to a new area where different plans are available.",
               "Getting married, or having or adopting a child.",
             ],
@@ -881,6 +884,10 @@ export const GUIDES: Guide[] = [
             a: "No. Marketplace premiums are the same whether you enroll on your own or through a licensed agent. Agents are paid by the insurance companies.",
           },
           {
+            q: "Can I still get health insurance after January 15?",
+            a: "Only if you have a qualifying life event, such as losing other coverage, moving, getting married or having a baby, and usually within 60 days of it. Otherwise you can enroll in the next Open Enrollment, which usually starts November 1. Call us and we'll check whether you qualify.",
+          },
+          {
             q: "What if I miss the Open Enrollment deadline?",
             a: "You'll need a qualifying life event, such as losing other coverage or moving, to enroll before the next Open Enrollment. Call us and we'll check whether you qualify.",
           },
@@ -896,15 +903,15 @@ export const GUIDES: Guide[] = [
         relatedLabel: "Get free help with Florida health insurance",
       },
       es: {
-        title: "Inscripción Abierta del ACA en Florida 2027: Fechas Límite y Ayuda Gratis",
+        title: "Inscripción Abierta del ACA en Florida: Fechas, Inscripción Especial y Ayuda Gratis",
         description:
-          "La Inscripción Abierta del ACA en Florida para 2027 termina el 15 de ene. de 2027: inscríbase antes y su cobertura empieza el 1 de feb. Ayuda gratis.",
+          "La Inscripción Abierta del ACA 2027 en Florida terminó el 15 de enero. Aún puede inscribirse tras un evento de vida que califique. Ayuda gratis en español.",
         intro:
-          "Florida usa HealthCare.gov, el Mercado de Seguros Médicos federal, para los planes de la Ley de Cuidado de Salud Asequible (ACA). Aquí le explicamos cuándo puede inscribirse, qué necesita y cómo obtener ayuda para elegir un plan sin costo adicional.",
+          "Florida usa HealthCare.gov, el Mercado de Seguros Médicos federal, para los planes de la Ley de Cuidado de Salud Asequible (ACA). La Inscripción Abierta para la cobertura de 2027 terminó el 15 de enero de 2027. Si tuvo un evento de vida que califique, como perder otra cobertura, es posible que todavía pueda inscribirse. Aquí le explicamos cuándo puede inscribirse, qué necesita y cómo obtener ayuda para elegir un plan sin costo adicional.",
         takeaways: [
-          "La Inscripción Abierta empieza el 1 de noviembre.",
-          "Para la cobertura de 2027, la Inscripción Abierta va del 1 de noviembre de 2026 al 15 de enero de 2027. Inscríbase a más tardar el 15 de diciembre para tener cobertura desde el 1 de enero; si se inscribe del 16 de diciembre al 15 de enero, empieza el 1 de febrero.",
-          "Fuera de la Inscripción Abierta necesita un evento de vida que califique para inscribirse.",
+          "La Inscripción Abierta para la cobertura de 2027 terminó el 15 de enero de 2027. La próxima normalmente empieza el 1 de noviembre.",
+          "Hasta entonces, solo puede inscribirse después de un evento de vida que califique, como perder otra cobertura, mudarse, casarse o tener un bebé, normalmente dentro de los 60 días siguientes.",
+          "Si califica, revisamos sus opciones y le ayudamos con la solicitud, en español o inglés.",
           "Inscribirse con un agente con licencia no le cuesta más: la prima es la misma.",
         ],
         sections: [
@@ -917,7 +924,7 @@ export const GUIDES: Guide[] = [
           {
             h: "Cuándo puede inscribirse",
             p: [
-              "La Inscripción Abierta para el próximo año empieza el 1 de noviembre. Para la cobertura de 2027 dura hasta el 15 de enero de 2027, según HealthCare.gov. Para tener cobertura desde el 1 de enero, inscríbase a más tardar el 15 de diciembre; si se inscribe entre el 16 de diciembre y el 15 de enero, la cobertura empieza el 1 de febrero. Las fechas han cambiado en los últimos años, así que revise HealthCare.gov cada otoño.",
+              "La Inscripción Abierta para el próximo año empieza el 1 de noviembre. Para la cobertura de 2027 duró hasta el 15 de enero de 2027, según HealthCare.gov. Para tener cobertura desde el 1 de enero, inscríbase a más tardar el 15 de diciembre; si se inscribe entre el 16 de diciembre y el 15 de enero, la cobertura empieza el 1 de febrero. Las fechas han cambiado en los últimos años, así que revise HealthCare.gov cada otoño.",
               "Durante la Inscripción Abierta también puede cambiar de plan o actualizar su información. Si ya tiene un plan del Mercado, revíselo cada año: las primas, las redes de médicos y su ayuda financiera pueden cambiar.",
             ],
           },
@@ -927,7 +934,7 @@ export const GUIDES: Guide[] = [
               "Fuera de la Inscripción Abierta, solo puede inscribirse después de un evento de vida que califique, normalmente dentro de los 60 días siguientes. Ejemplos comunes:",
             ],
             list: [
-              "Perder otra cobertura de salud, como un plan del trabajo o Medicaid.",
+              "Perder otra cobertura de salud, como un plan del trabajo o Medicaid, o cumplir 26 años y salir del plan de sus padres.",
               "Mudarse a una zona nueva donde hay otros planes disponibles.",
               "Casarse, o tener o adoptar un hijo.",
             ],
@@ -960,6 +967,10 @@ export const GUIDES: Guide[] = [
           {
             q: "¿Cuesta más inscribirse con un agente de seguros?",
             a: "No. Las primas del Mercado son las mismas si se inscribe por su cuenta o con un agente con licencia. A los agentes les pagan las compañías de seguros.",
+          },
+          {
+            q: "¿Todavía puedo sacar seguro médico después del 15 de enero?",
+            a: "Solo si tiene un evento de vida que califique, como perder otra cobertura, mudarse, casarse o tener un bebé, y normalmente dentro de los 60 días siguientes. Si no, puede inscribirse en la próxima Inscripción Abierta, que normalmente empieza el 1 de noviembre. Llámenos y revisamos si califica.",
           },
           {
             q: "¿Qué pasa si no me inscribo antes de la fecha límite?",
